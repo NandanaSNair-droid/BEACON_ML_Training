@@ -1,1 +1,1 @@
-# BEACON_ML_Training
+BEACON Machine Learning Training
